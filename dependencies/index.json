@@ -399,7 +399,9 @@
         "sas_workshops_lib_lunit_for_g_cli",
         "sas_workshops_lib_lunit_for_g_cli-1.2.1.85",
         "sas_workshops_lib_lunit_for_g_cli-v1.2.1.85",
-        "wiresmith_technology_lib_g_cli-3.0.1.98"
+        "wiresmith_technology_lib_g_cli",
+        "wiresmith_technology_lib_g_cli-3.0.1.98",
+        "wiresmith_technology_lib_g_cli-v3.0.1.98"
       ],
       "failed_packages": [],
       "nipkg_ready": true,
